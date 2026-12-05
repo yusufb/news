@@ -1,5 +1,5 @@
 const content = `<ul>
-<li>British actor <b><a href="/wiki/Michael_Caine" title="Michael Caine">Michael Caine</a></b> dies at the age of 93.</li> 
 <li>American investor and philanthropist <b><a href="/wiki/Warren_Buffett" title="Warren Buffett">Warren Buffett</a></b> dies at the age of 96.</li> 
+<li>British actor <b><a href="/wiki/Michael_Caine" title="Michael Caine">Michael Caine</a></b> dies at the age of 93.</li> 
 <li>Following <b><a href="/wiki/2026_Swedish_general_election" title="2026 Swedish general election">the Swedish general election</a></b>, the <a href="/wiki/Moderate_Party" title="Moderate Party">M</a>+<a href="/wiki/Centre_Party_(Sweden)" title="Centre Party (Sweden)">C</a>+<a href="/wiki/Christian_Democrats_(Sweden)" title="Christian Democrats (Sweden)">KD</a>+<a href="/wiki/Liberals_(Sweden)" title="Liberals (Sweden)">L</a> coalition <b><a href="/wiki/2026_Swedish_government_formation" title="2026 Swedish government formation">forms a minority government</a></b> led by incumbent prime minister <a href="/wiki/Ulf_Kristersson" title="Ulf Kristersson">Ulf Kristersson</a>.</li>
 </ul>`;
