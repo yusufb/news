@@ -1,6 +1,6 @@
 const content = `<ul>
 <li>The United States <b><a href="/wiki/2026_United_States_attack_on_Cuba" title="2026 United States attack on Cuba">launches airstrikes</a></b> against targets in <a href="/wiki/Havana" title="Havana">Havana</a>, Cuba.</li> 
-<li><b><a href="/wiki/2026_Kinshasa_floods" title="2026 Kinshasa floods">Flooding</a></b> in <a href="/wiki/Kinshasa" title="Kinshasa">Kinshasa</a>, Democratic Republic of the Congo, kills 115 people and leaves 12 others missing.</li> 
+<li><b><a href="/wiki/2026_Kinshasa_floods" title="2026 Kinshasa floods">Flooding</a></b> in <a href="/wiki/Kinshasa" title="Kinshasa">Kinshasa</a>, Democratic Republic of the Congo, leaves 115 people dead.</li> 
 <li><a href="/wiki/Catherine_Pollard" title="Catherine Pollard">Catherine Pollard</a> of Guyana <b><a href="/wiki/2026_United_Nations_Secretary-General_selection" title="2026 United Nations Secretary-General selection">is appointed</a></b> as caretaker <a href="/wiki/Secretary-General_of_the_United_Nations" title="Secretary-General of the United Nations">secretary-general of the United Nations</a> following a stalemate in the <a href="/wiki/United_Nations_Security_Council" title="United Nations Security Council">Security Council</a>.</li> 
 <li>American actor and filmmaker <b><a href="/wiki/Clint_Eastwood" title="Clint Eastwood">Clint Eastwood</a></b> dies at the age of 96.</li>
 </ul>`;
